@@ -1,0 +1,19 @@
+:root{--lacquer:#111316;--plate:#1e2125;--groove:#33373d;--chrome:#dae0e6;--smoke:#89909a;--signal:#ff7a1a;--teal:#3dd9c1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--lacquer);color:var(--chrome);font:17px/1.55 "SF Pro Display","Helvetica Neue",Arial,sans-serif;font-stretch:condensed}
+main{max-width:700px;margin:0 auto;padding:36px 20px 60px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:30px;border-bottom:1px solid var(--groove);padding-bottom:18px}
+header img{width:52px;height:52px;border-radius:11px}
+header b{font-size:13px;letter-spacing:.2em;color:var(--signal)}
+header small{display:block;color:var(--smoke);font-size:15px}
+h1{font-size:36px;line-height:1.1;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px;color:var(--signal)}
+p{margin:0 0 12px}
+section{background:var(--plate);border:1px solid var(--groove);border-radius:4px;padding:16px 18px;margin:12px 0}
+section p:last-child{margin:0}
+a{color:var(--signal)}
+.dim{color:var(--smoke)}
+table{border-collapse:collapse;font-size:14px;margin-top:6px}
+td,th{border:1px solid var(--groove);padding:3px 8px;text-align:center}
+th{color:var(--smoke);font-weight:600}
+nav{margin-top:30px;display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
